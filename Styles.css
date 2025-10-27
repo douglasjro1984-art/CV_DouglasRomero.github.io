@@ -1,0 +1,136 @@
+
+/* --- Estilos para la Foto de Perfil --- */
+.foto-perfil {
+    width: 200px;       /* Ancho de la foto */
+    height: 200px;      /* Alto de la foto (igual al ancho para que sea cuadrada) */
+    border-radius: 50%; /* Esto la hace redonda */
+    object-fit: cover;  /* Asegura que la imagen cubra el área sin distorsionarse */
+    margin-bottom: 15px; /* Espacio debajo de la foto */
+    border: 3px solid #004a80; /* Un borde sutil alrededor */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Una pequeña sombra */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    /* RUTA CORREGIDA: Salimos de la carpeta 'css' (..) y entramos a 'img' */
+    background-image: url('img/fondo_cv.jpg'); 
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+}
+.cv-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: rgb(194, 187, 187);
+    padding: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera para el efecto de "hoja" */
+}
+
+/* --- Estilos de Encabezado --- */
+.perfil {
+    /* --- NUEVOS ESTILOS PARA ALINEAR FOTO A LA IZQUIERDA --- */
+.header-contenido {
+    display: flex; /* Habilita Flexbox */
+    align-items: center; /* Alinea los ítems verticalmente al centro */
+    gap: 25px; /* Espacio entre la foto y el texto */
+    padding-bottom: 20px;
+}
+
+/* Modificar los estilos del texto para que no se centren */
+.info-texto {
+    /* Asegura que el texto comience a la izquierda */
+    text-align: left; 
+}
+
+/* --- Modificaciones en Estilos Existentes --- */
+
+/* 1. Elimina la alineación central del perfil antiguo */
+.perfil {
+    /* ELIMINA o COMENTA: text-align: center; */
+    border-bottom: 2px solid #333; 
+    padding-bottom: 0; /* Lo movemos al .header-contenido */
+    margin-bottom: 20px;
+}
+
+/* 2. Ajuste de márgenes del título principal */
+.info-texto h1 {
+    margin-top: 0; 
+}
+    border-bottom: 2px solid #333; /* Línea de separación sutil */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.perfil h1 {
+    color: #004a80; /* Un azul profesional */
+    margin-bottom: 5px;
+}
+
+.perfil .titulo {
+    font-size: 1.1em;
+    color: #0f0f0f;
+    margin-bottom: 15px;
+}
+
+.contacto {
+    font-size: 0.9em;
+    color: #111111;
+}
+
+.contacto a {
+    color: #004a80;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- Estilos de Secciones --- */
+.seccion {
+    margin-bottom: 30px;
+}
+
+.seccion h2 {
+    color: #333;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Estilos de la Experiencia y Formación */
+.trabajo, .formacion {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid #004a80; /* Barra lateral para destacar el contenido */
+}
+
+.subtitulo {
+    font-style: italic;
+    color: #666;
+    margin-top: 0;
+}
+
+/* Estilos de la lista de habilidades */
+.habilidades-lista {
+    list-style: none; /* Quitamos los puntos de la lista */
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px; /* Espacio entre los elementos de la lista */
+}
+
+.habilidades-lista li {
+    background-color: #e0f7fa; /* Fondo ligero para cada habilidad */
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+/* Limpieza de estilos para listas de experiencia */
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 0.95em;
+}
+
